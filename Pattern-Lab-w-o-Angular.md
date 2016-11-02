@@ -16,4 +16,4 @@ When Microapps want to include Pattern Lab, they include bcapp-pattern-lab using
 
 This will include the bcapp-pattern-lab.min.css file bundled in the /dist/ folder into the template index.
 
-Pattern Lab is then also included as an `@import` in the scss so that developers can utilize the mixins and variables available. 
+Pattern Lab is then also included as an `@import` in the scss so that developers can utilize the mixins and variables available in Plab. The additional styles are built as application.scss / application.css and is also inserted into the template.

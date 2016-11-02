@@ -31,5 +31,5 @@ Inserted in `<header>`
 - [application styles].css
 
 Inserted at the bottom of the document
-- bcapp-pattern-lab.min.js
+- bcapp-pattern-lab.min.js (still pending - not sure if this is even useful at all)
 

@@ -1,0 +1,19 @@
+Thoughts on decoupling Angular & Pattern Lab.
+
+## Introduction
+
+To service the BC ecosystem better, Pattern Lab needs to not be dependent on Angular so that legacy and new applications that are unable to use Angular can still benefit from the Plab design system.
+
+## Things to note about how Angular Microapps work in BigCommerce
+
+[Microapp architecture](https://intranet.bigcommerce.com/pages/viewpage.action?pageId=65870915) has it where the main Pattern Lab styles are included in the [template index](https://github.com/bigcommerce/bigcommerce/blob/master/app/templates/admin/angularmicroapp/index.html) file. 
+
+When Microapps want to include Pattern Lab, they include bcapp-pattern-lab using either bower or npm:
+
+```
+"bcapp-pattern-lab": "git@github.com:bigcommerce-labs/bcapp-pattern-lab.git#{{version #}}"
+```
+
+This will include the bcapp-pattern-lab.min.css file bundled in the /dist/ folder into the template index.
+
+Pattern Lab is then also included as an `@import` in the scss so that developers can utilize the mixins and variables available. 

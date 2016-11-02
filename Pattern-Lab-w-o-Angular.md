@@ -23,7 +23,7 @@ Pattern Lab is then also included as an `@import` in the scss so that developers
 Since we don't have this container, we need to make sure that any sites that aren't using it can still import the styles (and maybe even the JS) found in pattern lab.
 
 We need these files:
-[ Inserted in <header> ]
+[ Inserted in `<header>` ]
 - source_sans_pro.css
 - bcapp-pattern-lab.min.css
 - [application styles].css

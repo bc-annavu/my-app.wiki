@@ -33,3 +33,14 @@ Inserted in `<header>`
 Inserted at the bottom of the document
 - bcapp-pattern-lab.min.js (still pending - not sure if this is even useful at all)
 
+## There are three types of apps
+
+- Legacy apps that live within CP (can use Twig Templates)
+- Current application within the BCApp infrastructure
+- Independent apps that can live in CP, but is self-contained (Possibly Omnichannel / Catalog Transfer Team)
+
+First two option gets the benefit that they can just use the template to include both the font & bcapp-pattern-lab.min.css file since it's self contained.
+
+Last one needs to call it in particular and make sure the files are transferred to the project and hosted there or else it will not work.
+
+

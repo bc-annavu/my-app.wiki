@@ -43,4 +43,20 @@ First two option gets the benefit that they can just use the template to include
 
 Last one needs to call it in particular and make sure the files are transferred to the project and hosted there or else it will not work.
 
+## To not include Angular
+
+Using .bowerrc, add the following to ignore dependencies:
+
+```
+ignoreDependencies: {
+    "angular",
+    "angular-animate",
+    "angular-credit-cards",
+    "angular-gettext",
+    "angular-messages",
+    "angular-sanitize",
+    "angular-ui-router"
+}
+```
+
 
